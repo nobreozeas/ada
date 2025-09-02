@@ -52,6 +52,13 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
+				// Cores customizadas da Amazônia
+				'forest-green': 'hsl(var(--forest-green))',
+				'forest-light': 'hsl(var(--forest-light))',
+				'river-blue': 'hsl(var(--river-blue))',
+				'earth-brown': 'hsl(var(--earth-brown))',
+				'leaf-green': 'hsl(var(--leaf-green))',
+				'sky-blue': 'hsl(var(--sky-blue))',
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',
@@ -62,6 +69,9 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				}
+			},
+			fontFamily: {
+				sans: ['Inter', 'system-ui', 'sans-serif'],
 			},
 			borderRadius: {
 				lg: 'var(--radius)',

@@ -2,41 +2,65 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* ADA Amazonia Design System - Cores inspiradas na natureza amazônica */
 
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --foreground: 155 25% 15%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 155 25% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 155 25% 15%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Verde da floresta amazônica */
+    --primary: 155 70% 35%;
+    --primary-foreground: 0 0% 98%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Verde mais claro inspirado nas folhas */
+    --secondary: 140 40% 85%;
+    --secondary-foreground: 155 25% 15%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 140 30% 92%;
+    --muted-foreground: 155 15% 45%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Azul dos rios amazônicos */
+    --accent: 200 85% 45%;
+    --accent-foreground: 0 0% 98%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 140 20% 88%;
+    --input: 140 20% 88%;
+    --ring: 155 70% 35%;
 
-    --radius: 0.5rem;
+    --radius: 0.75rem;
+
+    /* Cores personalizadas da Amazônia */
+    --forest-green: 155 70% 35%;
+    --forest-light: 140 50% 50%;
+    --river-blue: 200 85% 45%;
+    --earth-brown: 25 40% 25%;
+    --leaf-green: 140 60% 60%;
+    --sky-blue: 200 100% 85%;
+    
+    /* Gradientes amazônicos */
+    --gradient-forest: linear-gradient(135deg, hsl(155 70% 35%), hsl(140 60% 60%));
+    --gradient-river: linear-gradient(135deg, hsl(200 85% 45%), hsl(200 100% 85%));
+    --gradient-earth: linear-gradient(135deg, hsl(25 40% 25%), hsl(155 70% 35%));
+    --gradient-hero: linear-gradient(135deg, hsl(155 70% 35%) 0%, hsl(200 85% 45%) 50%, hsl(140 60% 60%) 100%);
+    
+    /* Sombras */
+    --shadow-forest: 0 10px 30px -10px hsl(155 70% 35% / 0.3);
+    --shadow-river: 0 8px 25px -8px hsl(200 85% 45% / 0.25);
+    --shadow-soft: 0 4px 20px -4px hsl(155 25% 15% / 0.1);
+    
+    /* Transições suaves */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
 
     --sidebar-background: 0 0% 98%;
 
@@ -56,33 +80,41 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    --background: 155 25% 8%;
+    --foreground: 140 30% 92%;
 
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
+    --card: 155 25% 12%;
+    --card-foreground: 140 30% 92%;
 
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 155 25% 12%;
+    --popover-foreground: 140 30% 92%;
 
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary: 140 60% 60%;
+    --primary-foreground: 155 25% 8%;
 
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 155 20% 18%;
+    --secondary-foreground: 140 30% 92%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 155 20% 18%;
+    --muted-foreground: 140 15% 65%;
 
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
+    --accent: 200 85% 45%;
+    --accent-foreground: 0 0% 98%;
 
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
+    --border: 155 20% 18%;
+    --input: 155 20% 18%;
+    --ring: 140 60% 60%;
+    
+    /* Cores personalizadas no modo escuro */
+    --forest-green: 140 60% 60%;
+    --forest-light: 140 50% 70%;
+    --river-blue: 200 85% 45%;
+    --earth-brown: 25 30% 35%;
+    --leaf-green: 140 50% 70%;
+    --sky-blue: 200 80% 75%;
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -100,6 +132,96 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans;
+  }
+
+  /* Scroll suave */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Classes utilitárias personalizadas */
+  .text-gradient-forest {
+    background: var(--gradient-forest);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .text-gradient-river {
+    background: var(--gradient-river);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .bg-gradient-forest {
+    background: var(--gradient-forest);
+  }
+
+  .bg-gradient-river {
+    background: var(--gradient-river);
+  }
+
+  .shadow-forest {
+    box-shadow: var(--shadow-forest);
+  }
+
+  .shadow-river {
+    box-shadow: var(--shadow-river);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+}
+
+@layer components {
+  /* Botão Hero customizado */
+  .btn-hero {
+    @apply bg-gradient-forest text-white px-8 py-4 rounded-lg font-semibold text-lg shadow-forest hover:shadow-river transition-smooth hover:scale-105;
+  }
+
+  /* Botão Secondary customizado */
+  .btn-secondary {
+    @apply bg-white text-primary border-2 border-primary px-6 py-3 rounded-lg font-semibold hover:bg-primary hover:text-white transition-smooth;
+  }
+
+  /* Card com estilo amazônico */
+  .card-forest {
+    @apply bg-white rounded-xl shadow-soft border border-border p-6 hover:shadow-forest transition-smooth;
+  }
+
+  /* Seção com fundo */
+  .section-forest {
+    @apply bg-gradient-to-br from-secondary/30 to-sky-blue/20;
+  }
+
+  /* Animação de entrada */
+  .animate-fade-up {
+    animation: fadeUp 0.6s ease-out forwards;
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 }
