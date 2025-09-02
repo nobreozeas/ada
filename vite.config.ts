@@ -19,5 +19,5 @@ export default defineConfig(({ mode }) => ({
       "@": path.resolve(__dirname, "./src"),
     },
   },
-  base: mode === 'development' ? '/' : '/amazonia-viva-ada',
+  base: '/amazonia-viva-ada',
 }));
