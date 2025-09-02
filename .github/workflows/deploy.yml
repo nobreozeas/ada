@@ -21,6 +21,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+      # SPA fallback (React Router) — copia index.html para 404.html
+      - run: cp dist/index.html dist/404.html
+      # (Opcional) Domínio personalizado:
+      # - run: echo www.seudominio.com > dist/CNAME
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
