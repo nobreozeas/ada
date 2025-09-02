@@ -19,5 +19,5 @@ export default defineConfig(({ mode }) => ({
       "@": path.resolve(__dirname, "./src"),
     },
   },
-  base: 'https://nobreozeas.github.io/amazonia-viva-ada/',
+  base: '/',
 }));
